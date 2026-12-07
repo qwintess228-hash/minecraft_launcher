@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.example.minimalmenu.mixin",
+  "compatibilityLevel": "JAVA_8",
+  "refmap": "minimalmenu.refmap.json",
+  "client": [
+    "MainMenuScreenMixin",
+    "WorldLoadProgressScreenMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

@@ -1,0 +1,26 @@
+modLoader="javafml"
+loaderVersion="[36,)"
+license="MIT"
+
+[[mods]]
+modId="minimalmenu"
+version="1.0.1"
+displayName="Minimal Menu Mod"
+displayTest="IGNORE_ALL_VERSION"
+description='''
+Minimalistic Main Menu and World Loading Screen for Minecraft Forge 1.16.5.
+'''
+
+[[dependencies.minimalmenu]]
+    modId="forge"
+    mandatory=true
+    versionRange="[36,)"
+    ordering="NONE"
+    side="CLIENT"
+
+[[dependencies.minimalmenu]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.16.5,1.17)"
+    ordering="NONE"
+    side="CLIENT"
